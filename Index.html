@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ULTRA OPTIMIZER 2030</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#050816;
+color:white;
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+overflow:hidden;
+}
+
+body::before{
+content:"";
+position:fixed;
+width:300%;
+height:300%;
+background:
+radial-gradient(circle,#00ffff22 1px,transparent 1px);
+background-size:30px 30px;
+animation:move 20s linear infinite;
+}
+
+@keyframes move{
+from{transform:translate(0,0);}
+to{transform:translate(-300px,-300px);}
+}
+
+.panel{
+width:100%;
+max-width:420px;
+background:rgba(20,20,40,.7);
+backdrop-filter:blur(15px);
+border:1px solid #00ffff44;
+border-radius:25px;
+padding:20px;
+box-shadow:0 0 30px #00ffff55;
+position:relative;
+z-index:2;
+}
+
+.logo{
+text-align:center;
+font-size:28px;
+font-weight:bold;
+color:#00ffff;
+text-shadow:0 0 20px #00ffff;
+margin-bottom:20px;
+}
+
+.info{
+margin:15px 0;
+line-height:2;
+font-size:18px;
+}
+
+.card{
+background:#0f172a;
+padding:15px;
+border-radius:15px;
+margin-top:15px;
+border:1px solid #00ffff33;
+}
+
+.progress{
+height:16px;
+background:#111827;
+border-radius:20px;
+overflow:hidden;
+margin-top:5px;
+}
+
+.fill{
+height:100%;
+background:linear-gradient(90deg,#00ffff,#00ff88);
+}
+
+.btn{
+width:100%;
+padding:14px;
+margin-top:10px;
+border:none;
+border-radius:15px;
+background:linear-gradient(90deg,#00ffff,#0066ff);
+color:white;
+font-weight:bold;
+font-size:16px;
+cursor:pointer;
+box-shadow:0 0 20px #00ffff55;
+}
+
+.btn:hover{
+transform:scale(1.02);
+}
+
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:10px;
+margin-top:10px;
+}
+
+.small{
+padding:12px;
+font-size:14px;
+}
+</style>
+</head>
+<body>
+
+<div class="panel">
+
+<div class="logo">
+╔══════════════╗<br>
+ULTRA OPTIMIZER<br>
+2030<br>
+╚══════════════╝
+</div>
+
+<div class="info">
+⚙ CPU: <span id="cpu">48%</span><br>
+💾 RAM: <span id="ram">62%</span><br>
+🌡 TEMP: <span id="temp">34°C</span>
+</div>
+
+<button class="btn" onclick="turbo()">
+🚀 TURBO BOOST
+</button>
+
+<div class="grid">
+<button class="btn small">🧹 LIMPAR CACHE</button>
+<button class="btn small">🎮 MODO GAMER</button>
+<button class="btn small">🔋 ECONOMIA</button>
+<button class="btn small">⚡ FPS BOOST</button>
+</div>
+
+<div class="card">
+ARMAZENAMENTO
+<div class="progress">
+<div class="fill" style="width:78%"></div>
+</div>
+78%
+</div>
+
+<div class="card">
+RAM
+<div class="progress">
+<div class="fill" style="width:60%"></div>
+</div>
+60%
+</div>
+
+<div class="card">
+CPU
+<div class="progress">
+<div class="fill" style="width:40%"></div>
+</div>
+40%
+</div>
+
+<div class="grid">
+<button class="btn small">📊 DIAGNÓSTICO</button>
+<button class="btn small">⚙ CONFIGURAÇÕES</button>
+</div>
+
+</div>
+
+<script>
+function turbo(){
+
+let cpu=document.getElementById("cpu");
+let ram=document.getElementById("ram");
+let temp=document.getElementById("temp");
+
+cpu.innerHTML="28%";
+ram.innerHTML="41%";
+temp.innerHTML="29°C";
+
+alert("🚀 Sistema otimizado com sucesso!");
+}
+
+setInterval(()=>{
+document.getElementById("cpu").innerHTML =
+Math.floor(Math.random()*30+30)+"%";
+
+document.getElementById("ram").innerHTML =
+Math.floor(Math.random()*30+40)+"%";
+},3000);
+</script>
+
+</body>
+</html>
